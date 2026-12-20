@@ -5,6 +5,7 @@ A project repository for studentgrade.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `studentgrade.py`
